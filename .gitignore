@@ -1,0 +1,6 @@
+v3_data/audio/
+v3_data/*.mp3
+verify_cache_minpou.json
+__pycache__/
+*.pyc
+*.progress
